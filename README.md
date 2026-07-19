@@ -45,3 +45,7 @@ This project was developed during my **Data Analysis Internship at APSSDC**. It 
 4. Launch Jupyter Notebook:
    ```bash
     jupyter notebook Sleep_Health_Analysis.ipynb
+## 👤 Author
+- **Mendu Sri Lalitha Santhosh** 
+  - GitHub: [@m-santhosh-15](https://github.com/m-santhosh-15)
+  - LinkedIn: [Mendu Sri Lalitha Santhosh](https://www.linkedin.com/in/mendusanthosh)
